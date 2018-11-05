@@ -1,6 +1,6 @@
 # Snake by AS, JD, and LD
 
-![](http://i66.tinypic.com/332mow5.png)
+![](https://www.coolmathgames.com/sites/cmatgame/files/snake.png)
 
 Links to important things:
 * [Time Log for A.S.](https://github.com/LukeDarling/snake-asm/wiki/A.S.-Time-Log)
