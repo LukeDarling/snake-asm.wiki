@@ -1,7 +1,7 @@
-### Amy's Journal
+## Amy's Journal
 
 | Date | Tasks Accomplished | Time spent (hours' minutes") |   
 |------|--------------------|---------------------|  
 | 10/31 | Team meeting, brainstorming game ideas | 45" |  
 
-## Total Hours: .75
+### Total Hours: .75
