@@ -5,5 +5,6 @@
 | 10/31 | Team meeting, brainstorming game ideas |0' 45" |  
 | 11/10 | started Alpha code, debugging. |2' 00" | 
 | 11/12 | finished Alpha code, started snake design code, helped create border, debugging. |4' 00" | 
+| 11/15 | finished Beta code, figured out what we're going to do for the finish project |3' 00" | 
 
-### Total Hours: 6 hours 45 minutes
+### Total Hours: 9 hours 45 minutes
