@@ -1,13 +1,15 @@
 # TODO
 ### stuff we need to get done eventually
-* implement timing
-* get snake to move every X seconds
+* implement timing (Amy)
+* changing directions (Jonathan)
 * create random number generator (Luke)
-* display and increase score
+* place random food (put color on screen, place coordinates in variable) (Luke)
+* display and increase score (Amy)
 * create stack for snake (Jonathan) (done-ish)
-* create coordinate system for the board
-* push and pop for moving the snake
-* push no pop for eating food
+* push snake - pop snake methods (Jonathan)
+* create coordinate system for the board 
 * death detection (eating itself, hitting wall)
-* display start and end screens
+* food detection 
 * restart after death
+* display start and end screens (later)
+* music stuff (later)
