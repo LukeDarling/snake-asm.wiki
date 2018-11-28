@@ -9,3 +9,5 @@
 * push and pop for moving the snake
 * push no pop for eating food
 * death detection (eating itself, hitting wall)
+* display start and end screens
+* restart after death
