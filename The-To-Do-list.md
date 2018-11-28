@@ -1,9 +1,11 @@
 # TODO
 ### stuff we need to get done eventually
-* get tasks 3 & 4 to work properly
 * implement timing
 * get snake to move every X seconds
-* create random number generator
+* create random number generator (Luke)
 * display and increase score
-* design start game and end game screens (done)
-
+* create stack for snake (Jonathan) (done-ish)
+* create coordinate system for the board
+* push and pop for moving the snake
+* push no pop for eating food
+* death detection (eating itself, hitting wall)
