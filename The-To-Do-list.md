@@ -7,9 +7,9 @@
 * display and increase score (Amy)
 * create stack for snake (Jonathan) (done-ish)
 * push snake - pop snake methods (Jonathan)
-* create coordinate system for the board 
-* death detection (eating itself, hitting wall)
-* food detection 
-* restart after death
+* death detection (eating itself, hitting wall) (Luke)
+* food detection (Luke)
+* restart after death (Amy)
+
 * display start and end screens (later)
 * music stuff (later)
