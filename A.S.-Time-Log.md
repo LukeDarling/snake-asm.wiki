@@ -7,5 +7,7 @@
 | 11/12 | worked on _draw_block and border loop code. Got 4 tasks to run. Designed possible title and end screens | 4' 00" |
 | 11/15 | completed Beta code, started working on release |3' 00" | 
 | 11/27 | talked about release, wrote to-do list and helped assign tasks |2' 00" | 
+| 11/30 | worked on score, code formatting | 1' 30" |
+| 12/4  | Got the snake to move with the timer, tried to implement score, and managed to get sound effects working |4' 30" |
 
 ### Total Hours: -- hours & -- minutes
