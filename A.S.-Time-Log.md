@@ -9,5 +9,6 @@
 | 11/27 | talked about release, wrote to-do list and helped assign tasks |2' 00" | 
 | 11/30 | worked on score, code formatting | 1' 30" |
 | 12/4  | Got the snake to move with the timer, tried to implement score, and managed to get sound effects working |4' 30" |
+| 12/5 | Worked on score and Hanoi code along with general debugging| '6 30" |
 
 ### Total Hours: -- hours & -- minutes
