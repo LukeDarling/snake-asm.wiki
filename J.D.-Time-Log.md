@@ -8,4 +8,4 @@
 | 11/15 | finished Beta code, figured out what we're going to do for the finish project |3' 00" | 
 | 12/05 | push/pop functions, movement, drawing blocks, debugging (and there may have been some pizza in between it all |10' 00" | 
 
-### Total Hours: 9 hours 45 minutes
+### Total Hours: 19 hours 45 minutes
