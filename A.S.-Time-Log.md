@@ -13,4 +13,4 @@
 | 12/4  | Got the snake to move with the timer, tried to implement score, and managed to get sound effects working |4' 30" |
 | 12/5 | Worked on score and Hanoi code along with general debugging| '6 30" |
 
-### Total Hours: -- hours & -- minutes
+### Total Hours: 27 hours & 00 minutes
